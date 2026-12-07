@@ -1,10 +1,11 @@
 import styles from "./ProfileCard.module.css";
+import ProfilePhoto from "../assets/ProfilePhoto.png";
 
 function ProfileCard() {
     return (
         <div className={styles.card}>
-            <img src="https://i.pravatar.cc/300?img=12" 
-                alt="Profile"
+            <img src={ProfilePhoto} 
+                alt="Profile Photo"
                 className={styles.profileImage}
             />
 
