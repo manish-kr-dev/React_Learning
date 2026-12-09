@@ -1,0 +1,174 @@
+/* General */
+body {
+    background-color: #f5f7fb;
+    font-family: Arial, sans-serif;
+    color: #212529;
+}
+
+/* Navbar */
+.navbar {
+    min-height: 65px;
+    z-index: 1030;
+}
+
+.navbar-brand {
+    font-size: 21px;
+}
+
+.profile-img {
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Dashboard Layout */
+.dashboard-wrapper {
+    display: flex;
+    padding-top: 65px;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #ffffff;
+    border-right: 1px solid #dee2e6;
+    padding: 25px 15px;
+    position: fixed;
+    top: 65px;
+    bottom: 0;
+    overflow-y: auto;
+}
+
+.sidebar-heading {
+    color: #9299a3;
+    font-size: 12px;
+    font-weight: bold;
+    padding: 10px 12px;
+}
+
+.sidebar-nav .nav-link {
+    color: #5c6470;
+    padding: 12px;
+    margin-bottom: 5px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    transition: 0.3s;
+}
+
+.sidebar-nav .nav-link i {
+    font-size: 18px;
+}
+
+.sidebar-nav .nav-link:hover,
+.sidebar-nav .nav-link.active {
+    background-color: #e8f0ff;
+    color: #0d6efd;
+}
+
+.sidebar-footer {
+    margin-top: 35px;
+}
+
+/* Main Content */
+.main-content {
+    width: calc(100% - 250px);
+    margin-left: 250px;
+    padding: 30px;
+}
+
+/* Statistics Cards */
+.stat-card {
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.stat-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+}
+
+/* Tables */
+.table th {
+    font-size: 13px;
+    color: #68717d;
+    white-space: nowrap;
+}
+
+.table td {
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Cards */
+.card {
+    border-radius: 12px;
+}
+
+/* Recent Activity */
+.activity-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.activity-item:last-child {
+    margin-bottom: 0;
+}
+
+.activity-icon {
+    min-width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+/* Progress */
+.progress {
+    height: 10px;
+    border-radius: 20px;
+}
+
+/* Mobile and Tablet Responsive */
+@media (max-width: 991.98px) {
+    .main-content {
+        width: 100%;
+        margin-left: 0;
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .main-content {
+        padding: 20px 12px;
+    }
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    .main-content h2 {
+        font-size: 23px;
+    }
+
+    .stat-card .card-body {
+        padding: 15px;
+    }
+}
